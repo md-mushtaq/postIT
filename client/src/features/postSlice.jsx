@@ -4,7 +4,7 @@ import axios from "axios"
 
 export const sharePostThunk = createAsyncThunk("postsSlice/sharePostThunk", async (postData, { rejectWithValue }) => {
     try {
-        const myResult = await axios.post("http://localhost:3000/addPost", postData)
+        const myResult = await axios.post("https://postit-server-76hf.onrender.com/addPost", postData)
         return (myResult.data)
     }
     catch (error) {
@@ -14,7 +14,7 @@ export const sharePostThunk = createAsyncThunk("postsSlice/sharePostThunk", asyn
 
 export const getPostsThunk = createAsyncThunk("postsSlice/getPostsThunk", async (_, { rejectWithValue }) => {
     try {
-        const myResult = await axios.get("http://localhost:3000/allPosts")
+        const myResult = await axios.get("https://postit-server-76hf.onrender.com/allPosts")
         return (myResult.data)
     }
     catch (error) {
@@ -24,7 +24,7 @@ export const getPostsThunk = createAsyncThunk("postsSlice/getPostsThunk", async 
 
 export const getActiveUsersThunk = createAsyncThunk("postsSlice/getActiveUsersThunk", async (_, { rejectWithValue }) => {
     try {
-        const myResult = await axios.get("http://localhost:3000/activeUsers")
+        const myResult = await axios.get("https://postit-server-76hf.onrender.com/activeUsers")
         return (myResult.data)
 
     }
