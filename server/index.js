@@ -16,10 +16,10 @@ PostITApp.listen(process.env.PORT, async () => {
     try {
         //console.log("Server running at port " + process.env.PORT)
         console.log(`Server running at port ${process.env.PORT}`)
-        await mongoose.connect(`mongodb+srv://${process.env.UID}:${process.env.PWD}@cluster0.uqhgnwr.mongodb.net/${process.env.DB}`)
+        await mongoose.connect(`mongodb+srv://${process.env.USER_ID}:${process.env.USER_PWD}@cluster0.uqhgnwr.mongodb.net/${process.env.DB}`)
         console.log("Database connected !")
     } catch (err) {
-        console.log(err)
+        console(err)
     }
 })
 
