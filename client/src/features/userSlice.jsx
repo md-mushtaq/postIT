@@ -3,7 +3,7 @@ import axios from "axios";
 
 export const loginThunk = createAsyncThunk("userSlice/loginThunk", async (userData, { rejectWithValue }) => {
     try {
-        const myResult = await axios.post("http://localhost:3000/userLogin", userData);
+        const myResult = await axios.post("https://postit-server-76hf.onrender.com/userLogin", userData);
         return (myResult.data)
     }
     catch (error) {
@@ -14,7 +14,7 @@ export const loginThunk = createAsyncThunk("userSlice/loginThunk", async (userDa
 
 export const registerThunk = createAsyncThunk("userSlice/registerThunk", async (userData, { rejectWithValue }) => {
     try {
-        const myResult = await axios.post("http://localhost:3000/addUser", userData);
+        const myResult = await axios.post("https://postit-server-76hf.onrender.com/addUser", userData);
         return (myResult.data)
     }
     catch (error) {
