@@ -19,7 +19,7 @@ PostITApp.listen(process.env.PORT, async () => {
         await mongoose.connect(`mongodb+srv://${process.env.USER_ID}:${process.env.USER_PWD}@cluster0.uqhgnwr.mongodb.net/${process.env.DB}`)
         console.log("Database connected !")
     } catch (err) {
-        console(err)
+        console.log(err)
     }
 })
 
